@@ -8,7 +8,7 @@
   "icons": [
     {
       "src": "/icons_light.png",
-      "sizes": "600x584",
+      "sizes": "600x600",
       "type": "image/png",
       "purpose": "any"
     },
