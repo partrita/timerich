@@ -6,6 +6,8 @@ Learn more about the recommended Project Setup and IDE Support in the [Vue Docs 
 
 # timerich
 
+[![License](https://img.shields.io/github/license/partrita/timerich.svg)](https://github.com/partrita/timerich/blob/main/LICENSE)
+
 ## Apps in Toss
 
 ```bash
